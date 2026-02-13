@@ -14,13 +14,7 @@
 <div class="paragraph"><strong><font size="4">Built for the Ignition Developer</font></strong><br /><br /><font size="4">Integrating spreadsheets into a live industrial environment requires more than just a "save" button. DAXL provides the granular control needed for production-grade scripts:</font><br /><br /><ul><li><font size="4"><strong>Native Apache POI Support:</strong> Fully compatible with .xlsx and .xls formats. If Apache POI can build it, DAXL can handle it&mdash;from multi-sheet workbooks to specific cell formatting.</font><br></li><li><font size="4"><strong>Structured Jython Toolset:</strong> DAXL adds a dedicated suite of functions to the system.dast scope, making your scripts more readable, maintainable, and easier for other integrators to follow.</font><br></li><li><font size="4"><strong>Bidirectional Data Translation:</strong></font><ul><li><font size="4"><strong>From Spreadsheet to SCADA:</strong> Efficiently parse complex workbooks and map data directly into Ignition Datasets for use in Perspective, Vision, or SQL updates.</font></li><li><font size="4"><strong>From SCADA to Spreadsheet:</strong> Extract data from your tags, databases, or UI components and compile them into professional-grade spreadsheets for external stakeholders.</font></li></ul></li><li><font size="4"><strong>Environment Compatibility:</strong> Designed to function seamlessly across the Gateway, Designer, and Client scopes, ensuring your reporting and data-entry logic works exactly where you need it.</font><br /><br /></li></ul></div>
 
 <div class="wsite-spacer" style="height:14px;"></div>
-
-<div><div class="wsite-multicol"><div class="wsite-multicol-table-wrap" style="margin:0 -15px;">
-	<table class="wsite-multicol-table">
-		<tbody class="wsite-multicol-tbody">
-			<tr class="wsite-multicol-tr">
-				<td class="wsite-multicol-col" style="width:50%; padding:0 15px;">
-					
+	
 						
 
 <h2 class="wsite-content-title" style="text-align:left;"><font size="4" style="font-weight:normal">Workbook Tools</font></h2>
