@@ -9,3 +9,8 @@
 * [system.daxl.workbook.saveWorkbook](./Workbook-Tools)
 
 ***
+## [Sheet Tools](./Sheet-Tools)
+
+* [system.daxl.sheet.getSheetCount](./Sheet-Tools)
+* [system.daxl.sheet.getSheetCount](./Sheet-Tools)
+* [system.daxl.sheet.getSheetCount](./Sheet-Tools)
