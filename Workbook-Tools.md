@@ -2,7 +2,7 @@ The Workbook is the core object of any spreadsheet function. The daxl workbook t
 
 The following is a list of functions available in the system.daxl.workbook script tool:
 
-### newWorkbook
+### [newWorkbook](./newWorkbook)
 
 Creates a new, empty workbook, typically to be downloaded to a Perspective client or save to the Gateway when workbook creation is complete. Returns XSSFWORKBOOK.
 
