@@ -12,13 +12,13 @@ Opens a workbook from a byte array, usually provided from the Perspective File U
 
 ### openWorkbook
 
-Opens a workbook from a file, typically on the Gateway or a location accessible from the Gateway. This is a Gateway scoped function, thus the file should be located and accessible on the Gateway to use this method. Most useful for loading a pre-populated spreadsheet for loading of additional data.
+Opens a workbook from a file, typically on the Gateway or a location accessible from the Gateway. This is a Gateway scoped function, thus the file should be located and accessible on the Gateway to use this method. Most useful for loading a pre-populated spreadsheet for loading of additional data. Returns XSSFWORKBOOK.
 
-The openWorkbook function must be utilized to open, edit, and save existing workbooks. Utilize the event.file.copyTo(filePath) from the Perspective File Upload component to copy the file to the gateway, then open the file with this function. Returns XSSFWORKBOOK.
+The openWorkbook function must be utilized to open, edit, and save existing workbooks. Utilize the event.file.copyTo(filePath) from the Perspective File Upload component to copy the file to the gateway, then open the file with this function.
 
 ### downloadWorkbook
 
-Converts a workbook to a ByteArrayInputStream for use with system.perspective.download for saving to a Perspective client. Typically used after the creation of a new workbook, this conversion is required before calling system.perspective.download() function. Returns ByteArrayInputStream
+Converts a workbook to a ByteArrayInputStream for use with system.perspective.download for saving to a Perspective client. Typically used after the creation of a new workbook, this conversion is required before calling system.perspective.download() function. Returns ByteArrayInputStream.
 
 ### saveWorkbook
 
