@@ -35,12 +35,6 @@
 
 <div class="wsite-spacer" style="height:50px;"></div>
 
-
-					
-				</td>				<td class="wsite-multicol-col" style="width:50%; padding:0 15px;">
-					
-						
-
 <h2 class="wsite-content-title" style="text-align:left;"><font size="4">Dataset Tools</font><br></h2>
 
 <div class="paragraph" style="text-align:left;"><ul><li>system.daxl.dataset.datasetToSheet<br></li><li>system.daxl.dataset.datasetFromSheet<br></li><li>system.daxl.dataset.datasetAppendFromSheet</li></ul></div>
