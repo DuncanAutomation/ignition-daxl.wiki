@@ -1,4 +1,4 @@
-# DAXL: The Duncan Automation XL Spreadsheet Tool Wiki
+# DAXL: The Duncan Automation XL Spreadsheet Module Wiki
 ***
 ## [Workbook Tools](./Workbook-Tools)
 
