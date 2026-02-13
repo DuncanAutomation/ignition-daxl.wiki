@@ -2,13 +2,13 @@ The Workbook is the core object of any spreadsheet function. The daxl workbook t
 
 The following is a list of functions available in the system.daxl.workbook script tool:
 
-### uploadWorkbook
-
-Opens a workbook from a byte array, usually provided from the Perspective File Upload component, typically by utilizing the event.file.getBytes() method in the onActionPerformed event. Most useful in converting spreadsheet cell data to datasets utilizing system.daxl.dataset.* functions.
-
 ### newWorkbook
 
 Creates a new, empty workbook, typically to be downloaded to a Perspective client or save to the Gateway when workbook creation is complete.
+
+### uploadWorkbook
+
+Opens a workbook from a byte array, usually provided from the Perspective File Upload component, typically by utilizing the event.file.getBytes() method in the onActionPerformed event. Most useful in converting spreadsheet cell data to datasets utilizing system.daxl.dataset.* functions.
 
 ### openWorkbook
 
