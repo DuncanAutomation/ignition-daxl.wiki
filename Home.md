@@ -15,7 +15,7 @@
 
 <div class="wsite-spacer" style="height:14px;"></div>
 	
-# [Workbook Tools](./Workbook Tools)
+<h2>[Workbook Tools](./Workbook-Tools)
 
 * system.daxl.workbook.uploadWorkbook						
 
