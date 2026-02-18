@@ -2,7 +2,7 @@ The Sheet is a child object of the Workbook consisting of numerically indexed ta
 
 The following is a list of functions available in the system.daxl.workbook script tool:
 
-### getSheetCount
+### [getSheetCount](./getSheetCount)
 
 Gets a count of sheets from a workbook. Returns INT.
 
