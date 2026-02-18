@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type       |Parameter    |Description                                                                 |
 | --------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook  | workbook    | The workbook object to append the new sheet.                                   |
-| String    | name        | The name of the sheet to be appended.
+| String    | name        | The tab name of the sheet to be appended.
 
 ***
 
