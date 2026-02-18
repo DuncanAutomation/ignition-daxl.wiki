@@ -2,27 +2,28 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Appends a sheet to the end of a workbook.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.sheet.getSheetCount(workbook)```
+```system.daxl.sheet.appendSheet(workbook,name)```
 
 ***
 
 $\color{Orange}\Large{\textbf{Parameters}}$
 
-|Type     |Parameter    |Description                                                                 |
-| ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+|Type       |Parameter    |Description                                                                 |
+| --------- | ----------- | ---------------------------------------------------------------------------|
+| Workbook  | workbook    | The workbook object to append the new sheet.                                   |
+| String    | name        | The name of the sheet to be appended.
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**Workbook** - High level representation of a workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+**Workbook** - High level representation of a workbook. The top level object for creating new sheets/etc.
 
 ***
 
