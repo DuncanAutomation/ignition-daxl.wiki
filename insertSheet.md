@@ -2,27 +2,29 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Inserts a sheet to a specific location in the workbook with name.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.sheet.getSheetCount(workbook)```
+```system.daxl.sheet.insertSheet(workbook, name, index)```
 
 ***
 
 $\color{Orange}\Large{\textbf{Parameters}}$
 
-|Type     |Parameter    |Description                                                                 |
-| ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+|Type       |Parameter      |Description                                                                 |
+| --------- | ------------- | ---------------------------------------------------------------------------|
+| Workbook  | workbook      | The workbook object to insert the sheet.                                   |
+| String    | name          | The name of the sheet to be inserted.                                      |
+| Int       | index         | The index location of the sheet tab. First sheet is index of 0.
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**Workbook** - High level representation of a workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+**Workbook** - High level representation of a workbook. The top level object for creating new sheets/etc.
 
 ***
 
