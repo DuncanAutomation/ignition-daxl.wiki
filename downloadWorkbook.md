@@ -2,7 +2,7 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-Creates a new, empty workbook, typically to be downloaded to a Perspective client or save to the Gateway when workbook creation is complete.
+Converts a workbook to a ByteArrayInputStream for use with system.perspective.download for saving to a Perspective client. Typically used after the creation of a new workbook, this conversion is required before calling system.perspective.download() function.
 
 ***
 
@@ -22,7 +22,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**XSSFWorkbook** - High level representation of a .xlsx workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+**Workbook** - High level representation of a workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
 
 ***
 
