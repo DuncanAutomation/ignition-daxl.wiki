@@ -34,3 +34,15 @@ Gateway
 ***
 
 $\color{Orange}\Large{\textbf{Code Examples}}$
+```
+#Open the file
+filePath = C:/temp/template.xlsx
+myWorkbook = system.daxl.workbook.openWorkbook(filePath)
+
+#Do something with it like add sheets and data
+myWorkbook = doSomething(myWorkbook)
+
+#Download the file to the Perspective client
+byteArrayInputStream = system.daxl.workbook.downloadWorkbook(myWorkbook)
+filename = 'reportFromTemplate' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
+system.perspective.download(filename,byteArrayInputStream)
