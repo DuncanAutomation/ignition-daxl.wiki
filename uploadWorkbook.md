@@ -35,8 +35,10 @@ Perspective Session
 $\color{Orange}\Large{\textbf{Code Examples}}$
 ```
 def runAction(self, event):
+
      #OnFileRecieved event of the Perspective Upload component
      bytes = event.file.getBytes()
      myWorkbook = system.daxl.workbook.uploadWorkbook(bytes)
+
      #Retrieve data from the workbook and store in an Ignition compatible dataset.
      myDataset = system.daxl.dataset.datasetFromSheet(workbook, sheetIndex=0, headerRow=0, startCol = 1, endCol = 3, endRow=22)
