@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter     |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook to save to file.                                              |
-| String   | filePath    | 
+| String   | filePath    | A filepath string of a location accessible from the Gateway
 
 ***
 
