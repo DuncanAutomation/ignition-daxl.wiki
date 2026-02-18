@@ -2,7 +2,7 @@ $\color{Orange}\Large{\textbf{Description}}$
 
 # system.daxl.workbook.uploadWorkbook
 
-Opens a workbook from a byte array, usually provided from the Perspective File Upload component, typically by utilizing the event.file.getBytes() method in the onActionPerformed event. Most useful in converting spreadsheet cell data to datasets utilizing system.daxl.dataset.* functions.
+Opens a workbook from a byte array, usually provided from the Perspective File Upload component, typically by utilizing the event.file.getBytes() method in the onFileRecieved event. Most useful in converting spreadsheet cell data to datasets utilizing system.daxl.dataset.* functions.
 
 ***
 
