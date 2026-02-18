@@ -33,14 +33,14 @@ Gateway, Perspective Session
 ***
 
 $\color{Orange}\Large{\textbf{Code Examples}}$
-
-		#Create a new workbook
-		myWorkbook = system.daxl.workbook.newWorkbook()
-		#Do something with it, get a downlaodable file back
-		#dataset = self.view.getChild("root").custom.dataset_1
-		dataset = self.view.getChild("root").custom.uploadDataset
-		byteArrayInputStream = daxlDemoScript.doSomethingWithNewWorkbook(myWorkbook,dataset,True)
-		if byteArrayInputStream != None:
-			#Download the file to the Perspective cloent
-			filename = 'newDoSomthingDownload_' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
-			system.perspective.download(filename,byteArrayInputStream)
+```
+#Create a new workbook
+myWorkbook = system.daxl.workbook.newWorkbook()
+#Do something with it, get a downlaodable file back
+#dataset = self.view.getChild("root").custom.dataset_1
+dataset = self.view.getChild("root").custom.uploadDataset
+byteArrayInputStream = daxlDemoScript.doSomethingWithNewWorkbook(myWorkbook,dataset,True)
+if byteArrayInputStream != None:
+	#Download the file to the Perspective client
+	filename = 'newDoSomthingDownload_' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
+	system.perspective.download(filename,byteArrayInputStream)
