@@ -2,27 +2,27 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Gets a list of sheet names from a workbook.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.sheet.getSheetCount(workbook)```
+```system.daxl.sheet.getSheetNames(workbook)```
 
 ***
 
 $\color{Orange}\Large{\textbf{Parameters}}$
 
-|Type     |Parameter    |Description                                                                 |
-| ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+|Type      |Parameter    |Description                                                                  |
+| -------- | ----------- | ---------------------------------------------------------------------------|
+| Workbook | workbook    | The workbook object.
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**Workbook** - High level representation of a workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+**List[String]** - A list of strings representing the sheet names in the workbook.
 
 ***
 
