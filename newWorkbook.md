@@ -37,7 +37,7 @@ $\color{Orange}\Large{\textbf{Code Examples}}$
 #Create a new workbook
 myWorkbook = system.daxl.workbook.newWorkbook()
 
-#Do something with it, get a downlaodable file back
+#Do something with it like add sheets and data
 myWorkbook = doSomething(myWorkbook)
 
 #Convert the workbook to byteArray.
