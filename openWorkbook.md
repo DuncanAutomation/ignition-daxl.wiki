@@ -37,7 +37,9 @@ $\color{Orange}\Large{\textbf{Code Examples}}$
 #Open the file
 filePath = C:/temp/template.xlsx
 myWorkbook = system.daxl.workbook.openWorkbook(filePath)
-#Do something with the file, like populate a template with data.
+
+#Do something with it like add sheets and data
+myWorkbook = doSomething(myWorkbook)
 
 #Download the file to the Perspective client
 byteArrayInputStream = system.daxl.workbook.downloadWorkbook(myWorkbook)
