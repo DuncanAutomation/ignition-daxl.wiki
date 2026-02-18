@@ -2,7 +2,7 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Gets a count of sheets from a workbook.
 
 ***
 
@@ -15,14 +15,14 @@ $\color{Orange}\Large{\textbf{Syntax}}$
 $\color{Orange}\Large{\textbf{Parameters}}$
 
 |Type     |Parameter    |Description                                                                 |
-| ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+| -------- | ----------- | ---------------------------------------------------------------------------|
+| Workbook | workbook    | The workbook object.
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**Workbook** - High level representation of a workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+**INT** - A count of sheets in the workbook.
 
 ***
 
