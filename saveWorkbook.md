@@ -2,7 +2,7 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-Creates a new, empty workbook, typically to be downloaded to a Perspective client or save to the Gateway when workbook creation is complete.
+Saves a workbook to file, typically on the Gateway or a location accessible from the Gateway. This is a Gateway scoped function, thus the file location should be accessible on the Gateway to use this method. Use system.daxl.workbook.downloadWorkbook for downloading to a Perspective client.
 
 ***
 
@@ -14,21 +14,22 @@ $\color{Orange}\Large{\textbf{Syntax}}$
 
 $\color{Orange}\Large{\textbf{Parameters}}$
 
-|Type     |Parameter    |Description                                                                 |
-| ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+|Type     |Parameter     |Description                                                                 |
+| -------- | ----------- | ---------------------------------------------------------------------------|
+| Workbook | workbook    | The workbook to save to file.                                              |
+| String   | filePath    | 
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**XSSFWorkbook** - High level representation of a .xlsx workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+None
 
 ***
 
 $\color{Orange}\Large{\textbf{Scope}}$
 
-Gateway, Perspective Session
+Gateway
 
 ***
 
