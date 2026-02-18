@@ -6,30 +6,30 @@ The following is a list of functions available in the system.daxl.workbook scrip
 
 Gets a count of sheets from a workbook. Returns INT.
 
-### getSheetNames
+### [getSheetNames](./getSheetNames)
 
 Gets a list of sheet names from a workbook. Returns a LIST of STRING.
 
-### appendSheet
+### [appendSheet](./appendSheet)
 
 Appends a sheet to the end of a workbook. Returns WORKBOOK.
 
-### insertSheet
+### [insertSheet](./insertSheet)
 
 Inserts a sheet to a specific location in the workbook with name. Returns WORKBOOK.
 
-### moveSheet
+### [moveSheet](./moveSheet)
 
 Moves a sheet to a specific location in the workbook. Returns WORKBOOK.
 
-### renameSheet
+### [renameSheet](./renameSheet)
 
 Renames a sheet in the workbook. Returns WORKBOOK.
 
-### copySheet
+### [copySheet](./copySheet)
 
 Copies a sheet in the workbook to a new sheet in a specified position. Returns WORKBOOK.
 
-### deleteSheet
+### [deleteSheet](./deleteSheet)
 
 Removes a sheet from the workbook. Returns WORKBOOK.
