@@ -2,27 +2,28 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Removes a sheet from the workbook.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.sheet.getSheetCount(workbook)```
+```system.daxl.sheet.deleteSheet(workbook, index)```
 
 ***
 
 $\color{Orange}\Large{\textbf{Parameters}}$
 
-|Type     |Parameter    |Description                                                                 |
-| ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+|Type       |Parameter      |Description                                                                 |
+| --------- | ------------- | ---------------------------------------------------------------------------|
+| Workbook  | workbook      | The workbook object to delete the sheet. |
+| Int       | index | The index location of the sheet tab to be deleted. First sheet is index of 0.
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**Workbook** - High level representation of a workbook. This is the first object most users will construct whether they are reading or writing a workbook. It is also the top level object for creating new sheets/etc.
+**Workbook** - High level representation of a workbook. The top level object for creating new sheets/etc.
 
 ***
 
