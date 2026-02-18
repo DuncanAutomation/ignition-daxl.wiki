@@ -12,7 +12,7 @@
 ## [Sheet Tools](./Sheet-Tools)
 
 * [system.daxl.sheet.getSheetCount](./getSheetCount)
-* [system.daxl.sheet.getSheetNames](./getSheetName)
+* [system.daxl.sheet.getSheetNames](./getSheetNames)
 * [system.daxl.sheet.appendSheet](./appendSheet)
 * [system.daxl.sheet.insertSheet](./insertSheet)
 * [system.daxl.sheet.moveSheet](./moveSheet)
