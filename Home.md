@@ -11,14 +11,14 @@
 ***
 ## [Sheet Tools](./Sheet-Tools)
 
-* [system.daxl.sheet.getSheetCount](./Sheet-Tools)
-* [system.daxl.sheet.getSheetNames](./Sheet-Tools)
-* [system.daxl.sheet.appendSheet](./Sheet-Tools)
-* [system.daxl.sheet.insertSheet](./Sheet-Tools)
-* [system.daxl.sheet.moveSheet](./Sheet-Tools)
-* [system.daxl.sheet.renameSheet](./Sheet-Tools)
-* [system.daxl.sheet.copySheet](./Sheet-Tools)
-* [system.daxl.sheet.deleteSheet](./Sheet-Tools)
+* [system.daxl.sheet.getSheetCount](./getSheetCount)
+* [system.daxl.sheet.getSheetNames](./getSheetName)
+* [system.daxl.sheet.appendSheet](./appendSheet)
+* [system.daxl.sheet.insertSheet](./insertSheet)
+* [system.daxl.sheet.moveSheet](./moveSheet)
+* [system.daxl.sheet.renameSheet](./renameSheet)
+* [system.daxl.sheet.copySheet](./copySheet)
+* [system.daxl.sheet.deleteSheet](./deleteSheet)
 
 ***
 ## [Dataset Tools](./Dataset-Tools)
