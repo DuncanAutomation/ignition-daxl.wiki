@@ -42,7 +42,8 @@ myWorkbook = system.daxl.workbook.openWorkbook(filePath)
 #Do something with it like add sheets and data
 myWorkbook = doSomething(myWorkbook)
 
-#Download the file to the Perspective client
-byteArrayInputStream = system.daxl.workbook.downloadWorkbook(myWorkbook)
-filename = 'reportFromTemplate' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
-system.perspective.download(filename,byteArrayInputStream)
+#Save the file to the Gateway
+filename = 'OpenDoSomthingSave_' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
+filePath = "C:/temp/" + filename
+system.perspective.print(filePath)
+system.daxl.workbook.saveWorkbook(myWorkbook, filePath)
