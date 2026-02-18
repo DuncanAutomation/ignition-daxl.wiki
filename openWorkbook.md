@@ -2,13 +2,13 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-Creates a new, empty workbook, typically to be downloaded to a Perspective client or save to the Gateway when workbook creation is complete.
+Opens a workbook from a file, typically on the Gateway or a location accessible from the Gateway. This is a Gateway scoped function, thus the file should be located and accessible on the Gateway to use this method. Most useful for loading a pre-populated spreadsheet for loading of additional data.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.workbook.newWorkbook([numSheets])```
+```system.daxl.workbook.openWorkbook(filePath)```
 
 ***
 
@@ -16,7 +16,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 
 |Type     |Parameter    |Description                                                                 |
 | ------- | ----------- | ---------------------------------------------------------------------------|
-| Int     | numSheets   | Optional. Number of sheets to be added on creation. Default is 0.
+| String  | filePath    | A filepath that represents a .xlsx workbook file.
 
 ***
 
@@ -28,8 +28,18 @@ $\color{Orange}\Large{\textbf{Returns}}$
 
 $\color{Orange}\Large{\textbf{Scope}}$
 
-Gateway, Perspective Session
+Gateway
 
 ***
 
 $\color{Orange}\Large{\textbf{Code Examples}}$
+```
+#Open the file
+filePath = C:/temp/template.xlsx
+myWorkbook = system.daxl.workbook.openWorkbook(filePath)
+#Do something with the file, like populate a template with data.
+
+#Download the file to the Perspective client
+byteArrayInputStream = system.daxl.workbook.downloadWorkbook(myWorkbook)
+filename = 'reportFromTemplate' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
+system.perspective.download(filename,byteArrayInputStream)
