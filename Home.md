@@ -4,9 +4,9 @@
 
 * [system.daxl.workbook.newWorkbook](./newWorkbook)
 * [system.daxl.workbook.uploadWorkbook](./uploadWorkbook)
-* [system.daxl.workbook.openWorkbook](./Workbook-Tools)
-* [system.daxl.workbook.downloadWorkbook](./Workbook-Tools)
-* [system.daxl.workbook.saveWorkbook](./Workbook-Tools)
+* [system.daxl.workbook.openWorkbook](./openWorkbook)
+* [system.daxl.workbook.downloadWorkbook](./downloadWorkbook)
+* [system.daxl.workbook.saveWorkbook](./saveWorkbook)
 
 ***
 ## [Sheet Tools](./Sheet-Tools)
