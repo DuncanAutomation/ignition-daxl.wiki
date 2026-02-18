@@ -1,4 +1,4 @@
-# system.daxl.sheet.getSheetName
+# system.daxl.sheet.getSheetNames
 
 $\color{Orange}\Large{\textbf{Description}}$
 
