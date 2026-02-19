@@ -34,16 +34,15 @@ Gateway, Perspective Session
 
 $\color{Orange}\Large{\textbf{Code Examples}}$
 ```
-#Create a new workbook
-myWorkbook = system.daxl.workbook.newWorkbook()
+def runAction(self, event):
 
-#Do something with it like add sheets and data
-myWorkbook = doSomething(myWorkbook)
+     #Upload a workbook with the OnFileRecieved event of the Perspective Upload component
+     bytes = event.file.getBytes()
+     myWorkbook = system.daxl.workbook.uploadWorkbook(bytes)
 
-#Convert the workbook to byteArray.
-byteArrayInputStream = system.daxl.workbook.downloadWorkbook(myWorkbook)
+     #Get a sheet count
+     sheetCount = system.daxl.sheet.getSheetCount(myWorkbook)
 
-#Download the file to the Perspective client
-if byteArrayInputStream != None:
-	filename = 'newDoSomthingDownload_' + str(system.date.format(system.date.now(),"yyyyMMddHHmmss")) + '.xlsx'
-	system.perspective.download(filename,byteArrayInputStream)
+     #Use the sheet count it iterate through the individual sheets and store in a dataset array in the custom properties of the view
+     for sheet in range(sheetCount):
+          myDataset = system.daxl.dataset.datasetFromSheet(workbook, sheetIndex=0, headerRow=0, startCol = 1, endCol = 3, endRow=22)
