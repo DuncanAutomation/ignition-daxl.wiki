@@ -44,13 +44,11 @@ def runAction(self, event):
 	system.perspective.print(str(sheetCount))
 	
 	#Get the sheet names and store in a custom property in the view
-        #Use the sheet names to populate a dropdown selector
 	sheetNames = system.daxl.sheet.getSheetNames(uploadedWorkbook)
 	system.perspective.print(sheetNames)
 	self.view.getChild("root").custom.sheetNames = sheetNames
 	
-	#Use the sheet count it iterate through the individual sheets
-        #Store each sheets data in a dataset array in the custom properties of the view
+	#Use the sheet count it iterate through the individual sheets and store the datasets in a custom view array
 	for sheet in range(sheetCount):
 		tempDataset = system.daxl.dataset.datasetFromSheet(uploadedWorkbook, sheetIndex=sheet, headerRow = 0)
 		self.view.getChild("root").custom.datasetArray.append(tempDataset)
