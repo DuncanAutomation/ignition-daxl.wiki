@@ -48,7 +48,8 @@ def runAction(self, event):
 		system.perspective.print(sheetNames)
 		self.view.getChild("root").custom.sheetNames = sheetNames
 		
-		#Use the sheet count it iterate through the individual sheets and store in a dataset array in the custom properties of the view
+		#Use the sheet count it iterate through the individual sheets
+                #store in a dataset array in the custom properties of the view
 		for sheet in range(sheetCount):
 			system.perspective.print(str(sheet))
 			tempDataset = system.daxl.dataset.datasetFromSheet(uploadedWorkbook, sheetIndex=sheet, headerRow = 0)
