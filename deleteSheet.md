@@ -60,6 +60,11 @@ def runAction(self, event):
 	machineIndex = sheetNames.index("Machine 2")
 	sheetCount = system.daxl.sheet.getSheetCount(myWorkbook)
 	myWorkbook = system.daxl.sheet.copySheet(myWorkbook, "Machine 21", machineIndex, sheetCount)
+		
+	#Delete machine 3
+	sheetNames = system.daxl.sheet.getSheetNames(myWorkbook)
+	machineIndex = sheetNames.index("Machine 3")
+	myworkbook = system.daxl.sheet.deleteSheet(myWorkbook, machineIndex)
 	
 	#Convert the workbook to byteArray.
 	byteArrayInputStream = system.daxl.workbook.downloadWorkbook(myWorkbook)
