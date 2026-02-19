@@ -23,9 +23,9 @@
 ***
 ## [Dataset Tools](./Dataset-Tools)
 
-* [system.daxl.dataset.datasetToSheet](./Dataset-Tools)
-* [system.daxl.dataset.datasetFromSheet](./Dataset-Tools)
-* [system.daxl.dataset.datasetAppendFromSheet](./Dataset-Tools)
+* [system.daxl.dataset.datasetToSheet](./datasetToSheet)
+* [system.daxl.dataset.datasetFromSheet](./datasetFromSheet)
+* [system.daxl.dataset.appendDataset](./appendDataset)
 
 ***
 ## [Content Tools](./Content-Tools)
