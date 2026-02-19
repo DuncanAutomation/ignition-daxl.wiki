@@ -10,6 +10,6 @@ Copies a dataset to a sheet in the workbook. Returns WORKBOOK.
 
 Copies data from a sheet in a workbook and stores it in a dataset. Makes an attempt to determine the column datatype from the individual cells in the sheet. Returns DATASET.
 
-### datasetAppendFromSheet
+### appendDataset
 
 Copies data from a sheet in a workbook and stores it in a predefined dataset template, such as a dataset tag or dataset session prop. Number of columns and column datatypes are determined by the supplied template, which results in a more predictable outcome as opposed to relying on the spreadsheet datatypes and column count. Returns DATASET.
