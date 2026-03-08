@@ -40,3 +40,19 @@ Gateway, Perspective Session
 
 $\color{Orange}\Large{\textbf{Code Examples}}$
 ```
+#Upload a workbook with the OnFileRecieved event of the Perspective Upload component
+bytes = event.file.getBytes()
+uploadedWorkbook = system.daxl.workbook.uploadWorkbook(bytes)
+
+#Get a sheet count
+sheetCount = system.daxl.sheet.getSheetCount(uploadedWorkbook)
+
+#Get the sheet names and store in a custom property in the view
+sheetNames = system.daxl.sheet.getSheetNames(uploadedWorkbook)
+self.view.getChild("root").custom.sheetNames = sheetNames
+
+#Use the sheet count it iterate through the individual sheets and store in a dataset array in the custom properties of the view
+for sheet in range(sheetCount):
+	system.perspective.print(str(sheet))
+	tempDataset = system.daxl.dataset.datasetFromSheet(uploadedWorkbook, sheetIndex=sheet, headerRow = 0)
+	self.view.getChild("root").custom.datasetArray.append(tempDataset)
