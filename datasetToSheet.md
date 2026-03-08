@@ -2,13 +2,13 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Copies a dataset to a sheet in the workbook.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.sheet.getSheetCount(workbook)```
+```system.daxl.dataset.datasetToSheet```
 
 ***
 
@@ -16,7 +16,11 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 
 |Type           |Parameter          |Description                                                                 |
 | ------------- | ----------------- | ---------------------------------------------------------------------------|
-| Int       | numSheets     | Optional. Number of sheets to be added on creation. Default is 0.
+| Workbook       | workbook     | The workbook to add the dataset.
+| Dataset | dataset | The dataset to copy to the workbook.
+|int | sheetIndex | Optional. The index of the sheet to insert the dataset. Default is 0.
+| int | startRow | Optional. The sheet row that contains the first row of the dataset. Default is 0.
+| int       | startCol     | Optional. The sheet column that contains the first column of the dataset. Default is 0.
 
 ***
 
