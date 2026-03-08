@@ -16,13 +16,20 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 
 |Type           |Parameter          |Description                                                                 |
 | ------------- | ----------------- | ---------------------------------------------------------------------------|
-| Int       | numSheets     | Optional. Number of sheets to be added on creation. Default is 0.
+| Workbook | workbook | The workbook that contains the data. |
+| Dataset | inDataset | The dataset to append. This will be used as a template for the data types of each column.
+| int | sheetIndex | Optional. The index of the sheet that contains the data. Default is 0. |
+| int | startRow | Optional. The first row of data. Default is 1 (A header row is assumed present). |
+| int | endRow | Optional. The last row of data. Default is all rows where data is detected. |
+| int | startCol | Optional. The first column of data. Default is 0. endCol is derived from the number of columns found in the template dataset |
+| bool | clearOriginal | Optional. Removes all rows of data from the inDataset before appending new rows. Default is false. |
+| bool | abortOnError | Optional. Stops processing the spreadsheet data and logs an error code to the Gateway log. Default is false. |
 
 ***
 
 $\color{Orange}\Large{\textbf{Returns}}$
 
-**Workbook** - High level representation of a workbook. The top level object for creating new sheets/etc.
+**Dataset** - An Ignition Object that is a multidimensional collection of values, stored in a manner similar to how values on a spreadsheet appear.
 
 ***
 
