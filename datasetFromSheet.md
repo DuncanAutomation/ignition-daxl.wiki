@@ -44,14 +44,14 @@ $\color{Orange}\Large{\textbf{Code Examples}}$
 bytes = event.file.getBytes()
 uploadedWorkbook = system.daxl.workbook.uploadWorkbook(bytes)
 
-#Get a sheet count
-sheetCount = system.daxl.sheet.getSheetCount(uploadedWorkbook)
-
-#Get the sheet names and store in a custom property in the view
+#Get the sheet names and store in a custom property in the view.
 sheetNames = system.daxl.sheet.getSheetNames(uploadedWorkbook)
 self.view.getChild("root").custom.sheetNames = sheetNames
 
-#Use the sheet count it iterate through the individual sheets and store in a dataset array in the custom properties of the view
+#Get the sheet count
+sheetCount = system.daxl.sheet.getSheetCount(uploadedWorkbook)
+
+#Use the sheet count it iterate through the individual sheets and store in an array of datasets in the custom properties of the view
 for sheet in range(sheetCount):
 	system.perspective.print(str(sheet))
 	tempDataset = system.daxl.dataset.datasetFromSheet(uploadedWorkbook, sheetIndex=sheet, headerRow = 0)
