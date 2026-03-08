@@ -22,7 +22,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 | int | startRow | Optional. The first row of data. Default is 0 if no header row, 1 if header row is specified. |
 | int | endRow | Optional. The last row of data. Default is all rows where data is detected. |
 | int | startCol | Optional. The first column of data. Default is 0. |
-| int | endRow | Optional. The last row of data. Default is all columns where data is detected. |
+| int | endCol | Optional. The last column of data. Default is all columns where data is detected. |
 
 ***
 
