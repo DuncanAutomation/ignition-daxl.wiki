@@ -2,13 +2,13 @@
 
 $\color{Orange}\Large{\textbf{Description}}$
 
-TBD
+Copies data from a sheet in a workbook and stores it in a predefined dataset template, such as a dataset tag or dataset session prop. Number of columns and column datatypes are determined by the supplied template, which results in a more predictable outcome as opposed to relying on the spreadsheet datatypes and column count.
 
 ***
 
 $\color{Orange}\Large{\textbf{Syntax}}$
 
-```system.daxl.sheet.getSheetCount(workbook)```
+```system.daxl.dataset.appendDataset(workbook, inDataset, sheetIndex, startRow, endRow, startCol)```
 
 ***
 
