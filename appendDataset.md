@@ -41,4 +41,45 @@ Gateway, Perspective Session
 ***
 
 $\color{Orange}\Large{\textbf{Code Examples}}$
+
+Example #1 - Simple Append to an Existing Dataset Tag
+'''
+
+'''
+
+Example #2 - Read Multiple Sheets to Define a Project Configuration
 ```
+#This example reads a project configuration spreadsheet and 
+#inserts the data into a project configuration tag folder
+#using pre-configured dataset template tags to clearly define the datatsets
+
+#Upload a workbook with the OnFileRecieved event of the Perspective Upload component
+bytes = event.file.getBytes()
+uploadedWorkbook = system.daxl.workbook.uploadWorkbook(bytes)
+
+#Copy the device configuration template to the project configuration
+#List of template datasets to copy to the project folder
+templateTagList = ["[default]templates/Devices","[default]templates/Users","[default]templates/Settings"]
+#Create the project folder
+project = 'DA260309'
+destinationFolder = "[default]" + project
+
+#Copy the template datasets to the new project folder
+system.tag.copy(templateTagList, destinationFolder, 'o')
+#Read the project dataset tags. These will be used to name and strongly define the datatype for each column
+inDatasets = system.tag.readBlocking(templateTagList, 1000)
+
+#Get the sheet names
+sheetNames = system.daxl.sheet.getSheetNames(uploadedWorkbook)
+
+#Iterate through the datasets sheet by sheet
+for i in range(len(templateTagList)):
+	#destinationTag = templateTagList[i]
+	destinationName = templateTagList[i].rpartition('/')[-1]
+	destinationTag = destinationFolder + '/' + destinationName
+	for j in range(len(templateTagList)):
+		#Find the matching sheet, get the data, write to the tag
+		if sheetNames[j] == destinationName:
+			outDataset =  system.daxl.dataset.appendDataset(uploadedWorkbook, inDatasets[j].value, sheetIndex = j, clearOriginal = True)
+			system.perspective.print('Writing ' + str(outDataset.getRowCount()) + ' rows to ' + destinationTag)
+			system.tag.writeBlocking(destinationTag, outDataset, 1000)
