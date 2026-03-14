@@ -57,7 +57,6 @@ Example #2 - Read Multiple Sheets to Define a Project Configuration
 bytes = event.file.getBytes()
 uploadedWorkbook = system.daxl.workbook.uploadWorkbook(bytes)
 
-#Copy the device configuration template to the project configuration
 #List of template datasets to copy to the project folder
 templateTagList = ["[default]templates/Devices","[default]templates/Users","[default]templates/Settings"]
 #Create the project folder
@@ -74,12 +73,10 @@ sheetNames = system.daxl.sheet.getSheetNames(uploadedWorkbook)
 
 #Iterate through the datasets sheet by sheet
 for i in range(len(templateTagList)):
-	#destinationTag = templateTagList[i]
 	destinationName = templateTagList[i].rpartition('/')[-1]
 	destinationTag = destinationFolder + '/' + destinationName
 	for j in range(len(templateTagList)):
 		#Find the matching sheet, get the data, write to the tag
 		if sheetNames[j] == destinationName:
 			outDataset =  system.daxl.dataset.appendDataset(uploadedWorkbook, inDatasets[j].value, sheetIndex = j, clearOriginal = True)
-			system.perspective.print('Writing ' + str(outDataset.getRowCount()) + ' rows to ' + destinationTag)
 			system.tag.writeBlocking(destinationTag, outDataset, 1000)
