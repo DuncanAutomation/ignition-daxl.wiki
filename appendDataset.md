@@ -22,8 +22,9 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 | int | startRow | Optional. The first row of data. Default is 1 (A header row is assumed present). |
 | int | endRow | Optional. The last row of data. Default is all rows where data is detected. |
 | int | startCol | Optional. The first column of data. Default is 0. endCol is derived from the number of columns found in the template dataset |
-| bool | clearOriginal | Optional. Removes all rows of data from the inDataset before appending new rows. Default is false. |
-| bool | abortOnError | Optional. Stops processing the spreadsheet data and logs an error code to the Gateway log. Default is false. |
+| bool | clearOriginal | Optional. Clears all original data (if any) from the input dataset. Otherwise appends new data to the original data. Default is false. |
+| bool | abortOnError | Optional. True: Aborts on data type error and logs row and column location to the Gateway log. False: Inserts null value (or False if type BOOLEAN column) on data type error.  Default is false. |
+| bool | abortOnNull | Optional. Aborts on null value error and logs row and column location to the Gateway log. Default is false. |
 
 ***
 
