@@ -1,1 +1,1 @@
-Content tools are utilized for cell-by-cell level spreadsheet manipulation.
+Cell tools are utilized for cell-by-cell level spreadsheet manipulation.
