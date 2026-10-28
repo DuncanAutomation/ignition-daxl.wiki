@@ -1,5 +1,3 @@
-
-Setcelltype · MD
 # system.daxl.cell.setCellType
  
 $\color{Orange}\Large{\textbf{Description}}$
