@@ -4,6 +4,8 @@ $\color{Orange}\Large{\textbf{Description}}$
  
 Sets the value of a single cell. The row and cell are created if they do not exist. Numbers, booleans, dates, and strings are stored as their matching spreadsheet type. Dates are given a default format of m/d/yy h:mm:ss if the cell has no date format; use setDateFormat to change it. A value of None clears the cell.
  
+If the cell contains a formula, the formula is removed and replaced by the new value. The existing cell style (font, fill, borders, number format) is kept.
+ 
 ***
  
 $\color{Orange}\Large{\textbf{Syntax}}$
@@ -50,3 +52,4 @@ def runAction(self, event):
 	#Clear the first cell
 	myWorkbook = system.daxl.cell.setCellValue(myWorkbook, 0, 0, 0, None)
 ```
+ 
