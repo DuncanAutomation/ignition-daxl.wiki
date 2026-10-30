@@ -46,3 +46,15 @@
 * [system.daxl.cell.getCellFormula](./getCellFormula)
 * [system.daxl.cell.setDateFormat](./setDateFormat)
 * [system.daxl.cell.insertImage](./insertImage)
+***
+## [Style Tools](./Style-Tools)
+ 
+* [system.daxl.style.clearAllStylesSheet](./clearAllStylesSheet)
+* [system.daxl.style.clearAllStylesRange](./clearAllStylesRange)
+* [system.daxl.style.clearAllStylesCell](./clearAllStylesCell)
+* [system.daxl.style.setCellFont](./setCellFont)
+* [system.daxl.style.setCellBorder](./setCellBorder)
+* [system.daxl.style.setCellBackgroundColor](./setCellBackgroundColor)
+* [system.daxl.style.setRangeFont](./setRangeFont)
+* [system.daxl.style.setRangeBorder](./setRangeBorder)
+* [system.daxl.style.setRangeBackgroundColor](./setRangeBackgroundColor)
