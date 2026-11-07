@@ -19,7 +19,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | rowIndex    | The index of the cell row. The first row is index of 0. |
 | Integer  | colIndex    | The index of the cell column. The first column is index of 0. |
 | Object   | value       | The value to store. Number, boolean, date, or string. None clears the cell. |
