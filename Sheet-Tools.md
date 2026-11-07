@@ -33,6 +33,10 @@ Copies a sheet in the workbook to a new sheet in a specified position. Returns W
 ### [deleteSheet](./deleteSheet)
  
 Removes a sheet from the workbook. Returns WORKBOOK.
+
+### [getRowCount](./getRowCount)
+ 
+Gets the number of rows on a sheet, counted through the last row that exists. Empty rows between data rows are included, and an empty sheet returns 0. The result is the index where the next row can be added.
  
 ### [getRow](./getRow)
  
