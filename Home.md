@@ -18,6 +18,7 @@
 * [system.daxl.sheet.renameSheet](./renameSheet)
 * [system.daxl.sheet.copySheet](./copySheet)
 * [system.daxl.sheet.deleteSheet](./deleteSheet)
+* [system.daxl.sheet.getRowCount](./getRowCount)
 * [system.daxl.sheet.getRow](./getRow)
 * [system.daxl.sheet.insertRow](./insertRow)
 * [system.daxl.sheet.setColumnSize](./setColumnSize)
