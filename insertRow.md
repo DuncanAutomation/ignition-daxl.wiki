@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | rowIndex    | The index where the new row will be inserted. The first row is index of 0. |
  
 ***
