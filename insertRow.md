@@ -8,7 +8,7 @@ Inserts an empty row at a specific index. The existing row at that index and all
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.insertRow(workbook, [sheetIndex], rowIndex)```
+```system.daxl.sheet.insertRow(workbook, sheetIndex, rowIndex)```
  
 ***
  
