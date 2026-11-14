@@ -8,7 +8,7 @@ Freezes rows and columns so they stay visible while scrolling. The split values 
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.setFreezePane(workbook, [sheetIndex], [colSplit], [rowSplit])```
+```system.daxl.sheet.setFreezePane(workbook, sheetIndex, [colSplit], [rowSplit])```
  
 ***
  
@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | colSplit    | (Optional) Default = 0. The number of columns on the left to freeze. |
 | Integer  | rowSplit    | (Optional) Default = 0. The number of rows on the top to freeze. |
  
