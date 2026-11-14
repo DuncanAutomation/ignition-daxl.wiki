@@ -5,6 +5,8 @@ $\color{Orange}\Large{\textbf{Description}}$
 Shifts a range of rows up or down. A positive number of rows moves the range down, a negative number moves it up. Rows that are overwritten by the shift are lost.
 
 Positive values in numRows will insert an empty rows above the shift range, negative values in numRows will overwrite the existing rows above the shift range. To avoid overwrites on a negative shift insert empty rows first by shifting down, then shift the lower rows into the newly created empty rows.
+
+Use with caution when shifting rows in a negative direction.
  
 ***
  
