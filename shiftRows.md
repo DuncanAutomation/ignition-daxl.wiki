@@ -52,7 +52,7 @@ def runAction(self, event):
 	uploadedWorkbook = system.daxl.sheet.shiftRows(uploadedWorkbook, 0, 5, 10, -1)
 
 	#Set endRow = -1 to shift all rows down by one row, leaving row 0 empty
-	uploadedWorkbook = system.daxl.sheet.shiftRows(myWorkbook, 0, 0,-1,1)
+	uploadedWorkbook = system.daxl.sheet.shiftRows(myWorkbook, 0, 0, -1, 1)
 	#Get row count to find the last row
 	rowCount = system.daxl.sheet.getRowCount(workbook,0)
 	#Move the last row to the first row
