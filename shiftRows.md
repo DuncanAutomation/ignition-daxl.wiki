@@ -20,7 +20,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 | Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | startRow    | The first row of the range to shift. The first row is index of 0. |
 | Integer  | endRow      | The last row of the range to shift. Use a value of -1 to shift all rows below the start row.|
-| Integer  | numRows     | The number of rows to shift. Positive moves down, negative moves up. Positive values will insert an empty row, negative valueswill overwrite|
+| Integer  | numRows     | The number of rows to shift. Positive moves down, negative moves up. Positive values will insert an empty row, negative values will overwrite the existing rows. To avoid overwrites on a negative shift insert empty rows first by shifting down, then|
  
 ***
  
