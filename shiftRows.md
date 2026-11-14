@@ -48,7 +48,14 @@ def runAction(self, event):
 	#Move row 5 through the end of the sheet down by 2 rows
 	uploadedWorkbook = system.daxl.sheet.shiftRows(uploadedWorkbook, 0, 5, numRows=2)
  
-	#Move rows 5 through 10 up by 1 row
+	#Move rows 5 through 10 up by 1 row. Row 4 will be overwritten.
 	uploadedWorkbook = system.daxl.sheet.shiftRows(uploadedWorkbook, 0, 5, 10, -1)
+
+	#Set endRow = -1 to shift all rows down by one row, leaving row 0 empty
+	uploadedWorkbook = system.daxl.sheet.shiftRows(myWorkbook, 0, 0,-1,1)
+	#Get row count to find the last row
+	rowCount = system.daxl.sheet.getRowCount(workbook,0)
+	#Move the last row to the first row
+	myWorkbook = system.daxl.sheet.shiftRows(myWorkbook, sheetIndex, rowCount-1 ,rowCount-1,(rowCount-1)*-1)
 ```
  
