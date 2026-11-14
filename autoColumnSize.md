@@ -8,7 +8,7 @@ Automatically sizes a column to fit its contents. If no column is specified, eve
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.autoColumnSize(workbook, [sheetIndex], [column])```
+```system.daxl.sheet.autoColumnSize(workbook, sheetIndex, [column])```
  
 ***
  
@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | column      | (Optional) Default = All columns with data detected. The index of the column to size. The first column is index of 0. |
  
 ***
