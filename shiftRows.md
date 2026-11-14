@@ -17,9 +17,9 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | startRow    | The first row of the range to shift. The first row is index of 0. |
-| Integer  | endRow      | (Optional) Default = The last row on the sheet. The last row of the range to shift. |
+| Integer  | endRow      | The last row of the range to shift. |
 | Integer  | numRows     | The number of rows to shift. Positive moves down, negative moves up. |
  
 ***
