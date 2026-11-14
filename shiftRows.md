@@ -3,6 +3,8 @@
 $\color{Orange}\Large{\textbf{Description}}$
  
 Shifts a range of rows up or down. A positive number of rows moves the range down, a negative number moves it up. Rows that are overwritten by the shift are lost.
+
+Positive values in numRows will insert an empty rows above the shift range, negative values in numRows will overwrite the existing rows above the shift range. To avoid overwrites on a negative shift insert empty rows first by shifting down, then shift the lower rows into the newly created empty rows.
  
 ***
  
@@ -20,7 +22,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 | Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | startRow    | The first row of the range to shift. The first row is index of 0. |
 | Integer  | endRow      | The last row of the range to shift. Use a value of -1 to shift all rows below the start row.|
-| Integer  | numRows     | The number of rows to shift. Positive moves down, negative moves up. Positive values will insert an empty row, negative values will overwrite the existing rows. To avoid overwrites on a negative shift insert empty rows first by shifting down, then|
+| Integer  | numRows     | The number of rows to shift. Positive moves down, negative moves up.|
  
 ***
  
