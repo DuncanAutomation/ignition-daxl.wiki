@@ -10,7 +10,7 @@ If the cell contains a formula, the formula is removed and replaced by the new v
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.cell.setCellValue(workbook, [sheetIndex], rowIndex, colIndex, value)```
+```system.daxl.cell.setCellValue(workbook, sheetIndex, rowIndex, colIndex, value)```
  
 ***
  
