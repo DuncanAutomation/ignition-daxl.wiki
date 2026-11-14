@@ -8,7 +8,7 @@ Sets the zoom level of a sheet as a percentage. Valid values are 10 to 400. A va
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.setZoom(workbook, [sheetIndex], zoom)```
+```system.daxl.sheet.setZoom(workbook, sheetIndex, zoom)```
  
 ***
  
@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | zoom        | The zoom percentage, from 10 to 400. |
  
 ***
