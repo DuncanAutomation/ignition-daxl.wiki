@@ -8,7 +8,7 @@ Gets a row from a sheet. Optionally creates the row if it does not exist.
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.getRow(workbook, [sheetIndex], rowIndex, [create])```
+```system.daxl.sheet.getRow(workbook, sheetIndex, rowIndex, [create])```
  
 ***
  
