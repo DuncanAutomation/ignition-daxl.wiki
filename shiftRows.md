@@ -8,7 +8,7 @@ Shifts a range of rows up or down. A positive number of rows moves the range dow
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.shiftRows(workbook, [sheetIndex], startRow, [endRow], numRows)```
+```system.daxl.sheet.shiftRows(workbook, sheetIndex, startRow, endRow, numRows)```
  
 ***
  
