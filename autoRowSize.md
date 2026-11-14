@@ -8,7 +8,7 @@ Resets the height of a row to automatic, so the spreadsheet application fits the
  
 $\color{Orange}\Large{\textbf{Syntax}}$
  
-```system.daxl.sheet.autoRowSize(workbook, [sheetIndex], [rowIndex])```
+```system.daxl.sheet.autoRowSize(workbook, sheetIndex, [rowIndex])```
  
 ***
  
@@ -17,7 +17,7 @@ $\color{Orange}\Large{\textbf{Parameters}}$
 |Type     |Parameter    |Description                                                                 |
 | -------- | ----------- | ---------------------------------------------------------------------------|
 | Workbook | workbook    | The workbook object that contains the sheet. |
-| Integer  | sheetIndex  | (Optional) Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
+| Integer  | sheetIndex  | Default = 0. The index location of the sheet tab. The first sheet is index of 0. |
 | Integer  | rowIndex    | (Optional) Default = All rows. The index of the row to reset. The first row is index of 0. |
  
 ***
