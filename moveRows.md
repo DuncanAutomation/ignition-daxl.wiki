@@ -6,7 +6,7 @@ Moves a block of rows, starting at startRow, so that the first row of the block 
  
 The block must stay within the existing rows, so destRow can be at most the last row index minus numRows plus 1, which places the block at the end of the sheet. Nothing changes if destRow is the same as startRow. An error is raised if any index is out of range, if numRows is less than 1, or if the block extends past the last row.
  
-Formulas that refer to the moved rows are not guaranteed to be adjusted correctly.
+Row heights, cell styles and cell contents move with their rows. Formulas are copied as written, so relative references are not adjusted, and merged regions, hyperlinks and comments are not moved.
  
 ***
  
