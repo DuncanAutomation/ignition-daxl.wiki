@@ -42,9 +42,9 @@ Gets the number of rows on a sheet, counted through the last row that exists. Em
  
 Gets a row from a sheet, optionally creating it if it does not exist. Returns ROW, or None if the row does not exist.
  
-### [insertRow](./insertRow)
+### [insertRows](./insertRows)
  
-Inserts an empty row at a specific index and moves the rows below it down. Returns ROW.
+Inserts empty rows at a specific index and moves the rows below it down. Returns WORKBOOK.
  
 ### [setColumnSize](./setColumnSize)
  
