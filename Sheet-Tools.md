@@ -62,10 +62,6 @@ Sets the height of a row in points. Returns WORKBOOK.
  
 Resets one row, or all rows, to automatic height. Returns WORKBOOK.
  
-### [shiftRows](./shiftRows)
- 
-Shifts a range of rows up or down. Returns WORKBOOK.
- 
 ### [setZoom](./setZoom)
  
 Sets the zoom level of a sheet as a percentage, from 10 to 400. Returns WORKBOOK.
