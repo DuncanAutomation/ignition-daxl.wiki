@@ -33,10 +33,6 @@ Copies a sheet in the workbook to a new sheet in a specified position. Returns W
 ### [deleteSheet](./deleteSheet)
  
 Removes a sheet from the workbook. Returns WORKBOOK.
-
-### [getRowCount](./getRowCount)
- 
-Gets the number of rows on a sheet, counted through the last row that exists. Empty rows between data rows are included, and an empty sheet returns 0. The result is the index where the next row can be added.
  
 ### [getRow](./getRow)
  
@@ -44,7 +40,23 @@ Gets a row from a sheet, optionally creating it if it does not exist. Returns RO
  
 ### [insertRows](./insertRows)
  
-Inserts empty rows at a specific index and moves the rows below it down. Returns WORKBOOK.
+Inserts one or more empty rows at a specific index and moves the rows below them down. Returns WORKBOOK.
+ 
+### [deleteRows](./deleteRows)
+ 
+Deletes one or more rows at a specific index and moves the rows below them up. Returns WORKBOOK.
+ 
+### [moveRows](./moveRows)
+ 
+Moves a block of rows to a new position on the sheet. Returns WORKBOOK.
+ 
+### [duplicateRows](./duplicateRows)
+ 
+Duplicates a block of rows, inserting the copies directly below the source block. Returns WORKBOOK.
+ 
+### [getRowCount](./getRowCount)
+ 
+Gets the number of rows on a sheet, counted through the last row that exists. Returns INT.
  
 ### [setColumnSize](./setColumnSize)
  
@@ -73,3 +85,4 @@ Freezes rows and columns so they stay visible while scrolling. Returns WORKBOOK.
 ### [clearFreezePane](./clearFreezePane)
  
 Removes any freeze pane from a sheet. Returns WORKBOOK.
+ 
