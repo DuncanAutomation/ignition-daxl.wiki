@@ -2,7 +2,7 @@
  
 $\color{Orange}\Large{\textbf{Description}}$
  
-Inserts empty row at a specific index. The existing row at that index and all rows below it move down by one.
+Inserts empty rows at a specific index. The existing row at that index and all rows below it move down by one.
  
 ***
  
